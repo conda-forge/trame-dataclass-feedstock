@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.2.2"
+  version: "2.3.0"
 
 package:
   name: trame-dataclass
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/t/trame-dataclass/trame_dataclass-${{ version }}.tar.gz
-  sha256: 71a4887fa0f46147a661079f8d2b4e5cd80d68c752fe8afe8ba5332381a4fb99
+  sha256: 3dc913318c14bb32179602cab28e14d442f17a56183cc2046dc1024109db7bf0
 
 build:
   number: 0
